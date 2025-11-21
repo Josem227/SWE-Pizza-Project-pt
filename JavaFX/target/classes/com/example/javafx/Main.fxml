@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="705.0" prefWidth="815.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.javafx.Controller">
+   <children>
+      <Text layoutX="39.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="12.0" text="Beverage Menu" wrappingWidth="124.21630859375">
+         <font>
+            <Font name="Maku Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="35.0" layoutY="101.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Drinks:" wrappingWidth="68.71533203125">
+         <font>
+            <Font name="Maku Bold" size="16.0" />
+         </font>
+      </Text>
+      <Text layoutX="35.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Soft Drinks:" wrappingWidth="76.0">
+         <font>
+            <Font name="Maku Bold" size="14.0" />
+         </font>
+      </Text>
+      <ChoiceBox fx:id="SoftDrink" layoutX="51.0" layoutY="160.0" prefWidth="150.0" />
+      <Text layoutX="50.0" layoutY="218.0" strokeType="OUTSIDE" strokeWidth="0.0" text="\$2.00 Reg." wrappingWidth="101.46337890625" />
+      <Text layoutX="50.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="\$5.00 1 lit." wrappingWidth="76.0" />
+      <RadioButton fx:id="RegularSizeButton" layoutX="46.0" layoutY="263.0" mnemonicParsing="false" onAction="#updateTotal" text="Regular (Soft Drink)">
+         <font>
+            <Font name="Maku Bold" size="13.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="LiterSizeButton" layoutX="45.0" layoutY="293.0" mnemonicParsing="false" onAction="#updateTotal" text="Liter (Soft Drink)">
+         <font>
+            <Font name="Maku Bold" size="13.0" />
+         </font>
+      </RadioButton>
+      <Label fx:id="TotalLabel" ellipsisString="" layoutX="572.0" layoutY="491.0" prefHeight="27.0" prefWidth="180.0" text="Total: $">
+         <font>
+            <Font name="Maku Bold" size="16.0" />
+         </font>
+      </Label>
+      <Text layoutX="350.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Milk Shakes:" wrappingWidth="110.5">
+         <font>
+            <Font name="Maku Bold" size="14.0" />
+         </font>
+      </Text>
+      <ChoiceBox fx:id="MilkShakeChoice" layoutX="350.0" layoutY="160.0" prefWidth="150.0" />
+      <Text layoutX="350.0" layoutY="232.0" strokeType="OUTSIDE" strokeWidth="0.0" text="\$6.00 Lrg." />
+      <Text layoutX="350.0" layoutY="218.0" strokeType="OUTSIDE" strokeWidth="0.0" text="\$4.00 Reg." />
+      <RadioButton fx:id="RegSizeMlkShake" layoutX="349.0" layoutY="267.0" mnemonicParsing="false" onAction="#updateTotal" text="Regular (Milk Shake)">
+         <font>
+            <Font name="Maku Bold" size="13.0" />
+         </font>
+      </RadioButton>
+      <RadioButton fx:id="LrgSizeMlkShake" layoutX="348.0" layoutY="297.0" mnemonicParsing="false" onAction="#updateTotal" text="Large (Milk Shake)" />
+   </children>
+</AnchorPane>
